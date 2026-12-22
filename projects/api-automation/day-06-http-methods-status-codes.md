@@ -48,9 +48,9 @@
 
 ### TC-03: Retrieve Booking by ID
 
-- **Endpoint:** `/booking/2057`
+- **Endpoint:** `/booking/200`
 - **Method:** GET
-- **Booking ID:** 2057
+- **Booking ID:** 200
 - **Expected Result:** API returns the booking details associated with the requested ID.
 - **Actual HTTP Status:** Not recorded.
 - **Actual Response Body:**
